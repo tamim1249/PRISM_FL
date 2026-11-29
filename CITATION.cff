@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "PRISM-FL: From Patient Risk to Network Design"
+abstract: "Prediction-driven stochastic facility location framework for resilient and explainable healthcare supply chains."
+authors:
+  - family-names: Mahmud
+    given-names: Md Jubaer
+    affiliation: Southern New Hampshire University
+license: MIT
+version: 1.0.0
+date-released: 2026-11-29
+repository-code: "https://github.com/<your-username>/prism-fl"
+keywords:
+  - healthcare supply chain
+  - stochastic facility location
+  - predict-then-optimize
+  - conditional value-at-risk
+  - explainable AI
+  - small-area estimation

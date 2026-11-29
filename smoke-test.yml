@@ -1,0 +1,25 @@
+name: smoke-test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Compile check
+        run: python -m py_compile src/prism_fl_pipeline.py scripts/*.py tests/*.py figures/*.py
+      - name: End-to-end smoke test on synthetic data
+        env:
+          MPLBACKEND: Agg
+        run: python tests/smoke_test.py

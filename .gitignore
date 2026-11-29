@@ -1,0 +1,21 @@
+# data (public datasets are downloaded separately, see data/README.md)
+data/raw/
+*.csv
+!results/tables/*.csv
+# outputs
+outputs*/
+prism_fl/
+*_results.zip
+*.tiff
+# python / notebooks
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+# os / editors
+.DS_Store
+.idea/
+.vscode/
+tests/_synthetic/
